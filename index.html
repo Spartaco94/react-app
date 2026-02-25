@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="FitTracker Pro - App di Fitness Tracking Personale">
+    <meta property="og:title" content="FitTracker Pro">
+    <meta property="og:description" content="Tracciamento fitness personalizzato con insights avanzati e analisi dei progressi.">
+    <meta property="og:image" content="link_to_image">
+    <meta property="og:url" content="https://yourapp.github.io">
+    <title>FitTracker Pro</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+</head>
+<body>
+    <header>
+        <h1>FitTracker Pro</h1>
+        <nav>
+            <ul>
+                <li><a href="#dashboard">Dashboard</a></li>
+                <li><a href="#registrazione">Registrazione Allenamenti</a></li>
+                <li><a href="#timer">Timer Intervalli</a></li>
+                <li><a href="#calendario">Calendario</a></li>
+                <li><a href="#grafico">Grafico Progressi</a></li>
+                <li><a href="#esercizi">Lista Esercizi</a></li>
+                <li><a href="#impostazioni">Impostazioni Profilo</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section id="dashboard">
+            <h2>Dashboard</h2>
+            <p>Riepilogo allenamenti e progressi.</p>
+        </section>
+        <section id="registrazione">
+            <h2>Registrazione Allenamenti</h2>
+            <form id="registro-form">
+                <label for="esercizio">Esercizio:</label>
+                <input type="text" id="esercizio" required>
+                <label for="serie">Serie:</label>
+                <input type="number" id="serie" required>
+                <label for="ripetizioni">Ripetizioni:</label>
+                <input type="number" id="ripetizioni" required>
+                <label for="peso">Peso (kg):</label>
+                <input type="number" id="peso" required>
+                <button type="submit">Aggiungi Allenamento</button>
+            </form>
+        </section>
+        <section id="timer">
+            <h2>Timer Intervalli</h2>
+            <button id="start-timer">Inizia Timer</button>
+            <div id="timer-display"></div>
+        </section>
+        <section id="calendario">
+            <h2>Calendario Allenamenti</h2>
+            <p>Visualizza i tuoi allenamenti settimanali e mensili.</p>
+        </section>
+        <section id="grafico">
+            <h2>Grafico Progressi</h2>
+            <canvas id="grafico-progressi"></canvas>
+        </section>
+        <section id="esercizi">
+            <h2>Lista Esercizi</h2>
+            <ul id="lista-esercizi"></ul>
+        </section>
+        <section id="impostazioni">
+            <h2>Impostazioni Profilo</h2>
+            <form id="profilo-form">
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" required>
+                <button type="submit">Salva Impostazioni</button>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p>© 2023 FitTracker Pro. Tutti i diritti riservati.</p>
+        <a href="privacy-policy.html">Privacy Policy</a>
+    </footer>
+    <script src="app.js"></script>
+</body>
+</html>
